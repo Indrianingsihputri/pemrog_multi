@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Flask POST Sederhana</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h2>Form Data Mahasiswa</h2>
+
+    <form method="POST">
+        <label>Nama:</label><br>
+        <input type="text" name="nama" required><br><br>
+
+        <label>Umur:</label><br>
+        <input type="number" name="umur" required><br><br>
+
+        <button type="submit">Kirim</button>
+    </form>
+
+    {% if hasil %}
+    <h3>{{ hasil }}</h3>
+    {% endif %}
+
+</body>
+</html>
